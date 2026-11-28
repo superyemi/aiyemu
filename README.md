@@ -50,14 +50,14 @@
 
 这些地址可能随时调整，建议以本仓库最新公布的信息为准。
 
-* [优化线路1](https://xn--d7u85tfzqa4s-qd5s55bu940bs1zd.hezhongyi.net/)
-* [优化线路2](https://xn--nmz7ykdu4c8j-5s0us20luyzbph0e.hezhongyi.net/)
-* [优化线路3](https://xn--g8frnc95zty6-mx0uk27j28kt9k.hezhongyi.net/)
-* [优化线路4](https://xn--9ve7p8auwcs3-tl9t729ftoc49x.hezhongyi.net/)
-* [优化线路5](https://xn--mtpkbcd82u3n-m00x879dy6hfm2f.kingcom-dl.com/)
-* [优化线路6](https://xn--fbwsqay3dhue-n25vw6v792bqx2d.kingcom-dl.com/)
-* [优化线路7](https://xn--sgn9h5z6c43b-l13w972n356cul7d.kingcom-dl.com/)
-* [优化线路8](https://xn--wy9zurn5v2qg-n25vy04ssivbrdg.kingcom-dl.com/)
+* [优化线路1](https://xn--hjb62d7qvf-wx7r579jcczhs3e.hezhongyi.net/)
+* [优化线路2](https://xn--ctb5ma96pz-r82t178a544gh8f.hezhongyi.net/)
+* [优化线路3](https://xn--vg6cqu4pht-eb5quuf870b947a.hezhongyi.net/)
+* [优化线路4](https://xn--39huc2qvbd-vm4wa6224ea.hezhongyi.net/)
+* [优化线路5](https://xn--phnkxc8sfm-ex5qx81f62bw36t.kingcom-dl.com/)
+* [优化线路6](https://xn--7ns4xcqpbm-0u1q115jwnkixj.kingcom-dl.com/)
+* [优化线路7](https://xn--g247q96bjk-hi1tl12u8sag34b.kingcom-dl.com/)
+* [优化线路8](https://xn--h925cxjkn4-cn4pu82jgz4e8p2c.kingcom-dl.com/)
 
 
 **📢 访问提醒：**
