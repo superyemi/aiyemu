@@ -50,14 +50,14 @@
 
 这些地址可能随时调整，建议以本仓库最新公布的信息为准。
 
-* [优化线路1](https://xn--ekq7ax6utjmz-qd5s55bu940bs1zd.xinludianqi.net/)
-* [优化线路2](https://xn--bh9zrvxs3wmj-sq3tu906az2a1517a.xinludianqi.net/)
-* [优化线路3](https://xn--6va4cu3ghf7e-n25v071lqn8be71h.xinludianqi.net/)
-* [优化线路4](https://xn--pb5necz738rq-9203a1z7cjf2d5y1b.xinludianqi.net/)
-* [优化线路5](https://xn--pr3zdnhqmesk-mw2yo4zi61c9kza.xuelicai.net/)
-* [优化线路6](https://xn--7x8hscq4tke9-ft4s6736d8yeil4c.xuelicai.net/)
-* [优化线路7](https://xn--qd7e3mpx45cg-hs62av93mfzxaxx1a.xuelicai.net/)
-* [优化线路8](https://xn--mthfydr98g2w-kw8ui37dv51og8e.xuelicai.net/)
+* [优化线路1](https://xn--xqvtrwcd2mby-l44vx75l2s7ij3xa.xinludianqi.net/)
+* [优化线路2](https://xn--juvwzf65839t-rw9y20mux6pykb.xinludianqi.net/)
+* [优化线路3](https://xn--4hbtn5ax6rzs-h86sx33cow3d1dyk.xinludianqi.net/)
+* [优化线路4](https://xn--sck6wgpfv5de-vz0xg5cg04d9u2f.xinludianqi.net/)
+* [优化线路5](https://xn--2h8g65fk7dvn-9h3wu3v4j8aba.xuelicai.net/)
+* [优化线路6](https://xn--perjkf8scndw-007y26bi813bxtza.xuelicai.net/)
+* [优化线路7](https://xn--qa2cmr5v4k6j-4w4s1417c3nzb5gxa.xuelicai.net/)
+* [优化线路8](https://xn--jcxzd5kymg3h-ft4swfojq711f.xuelicai.net/)
 
 
 **📢 访问提醒：**
