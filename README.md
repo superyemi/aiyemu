@@ -50,14 +50,14 @@
 
 这些地址可能随时调整，建议以本仓库最新公布的信息为准。
 
-* [优化线路1](https://h6t35g9z7rjc.xinludianqi.net/)
-* [优化线路2](https://j59xzyv42gkr.xinludianqi.net/)
-* [优化线路3](https://xhsb58p3myfu.xinludianqi.net/)
-* [优化线路4](https://pg7ues8qzvb6.xinludianqi.net/)
-* [优化线路5](https://g9m74nfztk2x.xuelicai.net/)
-* [优化线路6](https://ct9xwn6gda23.xuelicai.net/)
-* [优化线路7](https://prjk92dt6amy.xuelicai.net/)
-* [优化线路8](https://md7s3259wrfz.xuelicai.net/)
+* [优化线路1](https://swjym385ceg7p.xinludianqi.net/)
+* [优化线路2](https://kypgsmqa84z3v.xinludianqi.net/)
+* [优化线路3](https://qnwb7f29grk4e.xinludianqi.net/)
+* [优化线路4](https://hx7gjuf5p6ce8.xinludianqi.net/)
+* [优化线路5](https://c7zmg54hr6xdf.xuelicai.net/)
+* [优化线路6](https://35rmfgektydhn.xuelicai.net/)
+* [优化线路7](https://y9c267rtzgbmu.xuelicai.net/)
+* [优化线路8](https://zh9wypuk42t38.xuelicai.net/)
 
 
 **📢 访问提醒：**
