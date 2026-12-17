@@ -50,14 +50,14 @@
 
 这些地址可能随时调整，建议以本仓库最新公布的信息为准。
 
-* [优化线路1](https://xn--b3cjtg9a5zxw-jm5t939q5mg2q4s.xinludianqi.net/)
-* [优化线路2](https://xn--7rdbk624zxpw-wb5v8570afra740a.xinludianqi.net/)
-* [优化线路3](https://xn--dh95kwq73eta-533ta4870a0s8t.xinludianqi.net/)
-* [优化线路4](https://xn--qyzrpagtcu3w-my76au70fb46bkep.xinludianqi.net/)
-* [优化线路5](https://xn--9gnf6mxapwds-1o9u6573a34ubba.xuelicai.net/)
-* [优化线路6](https://xn--qza296xf8ynk-jd2w209ajzz56c.xuelicai.net/)
-* [优化线路7](https://xn--v9ejrbyqtfsk-540tr70h815gx25a.xuelicai.net/)
-* [优化线路8](https://xn--mcx9k35nwjtv-z35tt9d8u1a9it.xuelicai.net/)
+* [优化线路1](https://sdphea945wub3.xinludianqi.net/)
+* [优化线路2](https://wnczb29mausp3.xinludianqi.net/)
+* [优化线路3](https://hmucg5k2p73fe.xinludianqi.net/)
+* [优化线路4](https://8xp4u7rqcydkt.xinludianqi.net/)
+* [优化线路5](https://x6hbcgre9pksf.xuelicai.net/)
+* [优化线路6](https://ce3678umvrnh4.xuelicai.net/)
+* [优化线路7](https://p7tnb24vqugr8.xuelicai.net/)
+* [优化线路8](https://kh8gwjc2yu3vm.xuelicai.net/)
 
 
 **📢 访问提醒：**
