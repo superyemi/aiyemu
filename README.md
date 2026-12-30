@@ -50,14 +50,14 @@
 
 这些地址可能随时调整，建议以本仓库最新公布的信息为准。
 
-* [优化线路1](https://xn---pw32sfgqcv-k66rz96o3vjxn5r.themeparkfair.com/)
-* [优化线路2](https://xn---thrw7befg8-7c1r510o8tiyks.themeparkfair.com/)
-* [优化线路3](https://xn---wr73fc4u8m-r98uef0003bt0zc.themeparkfair.com/)
-* [优化线路4](https://xn---ykr5ngh437-3l6tw16rpcxbis0f.themeparkfair.com/)
-* [优化线路5](https://xn---nwxzy8pegs-tv0s089fhy3i37m.chapingwaibao.com/)
-* [优化线路6](https://xn---ybrsgx6qpc-k66rw52sh5epp9n.chapingwaibao.com/)
-* [优化线路7](https://xn---mzxqvtfe3s-ns3sm933dggb2x0c.chapingwaibao.com/)
-* [优化线路8](https://xn---e8pfx3gsjb-o80vq43ehnbu29u.chapingwaibao.com/)
+* [优化线路1](https://xn---apfxr48tyuv9-vx4xz331ae6tays3a.themeparkfair.com/)
+* [优化线路2](https://xn---h4du7xfm3rts-o37vy19id62anf2o.themeparkfair.com/)
+* [优化线路3](https://xn---9prwvu2yda4e-h50uo40vh1bdy3m.themeparkfair.com/)
+* [优化线路4](https://xn---ykhjgas58uf7-v70ug27rfjaj332c.themeparkfair.com/)
+* [优化线路5](https://xn---z68vtsay7g9q-om0vd83gwxusm5g.chapingwaibao.com/)
+* [优化线路6](https://xn---5gsnueh9vd7p-v61yy05hj42atj8l.chapingwaibao.com/)
+* [优化线路7](https://xn---crufszedyjtb-vu3xj601aksah32a.chapingwaibao.com/)
+* [优化线路8](https://xn---t3epczfnh8qw-9k11az15jqj1a2i2j.chapingwaibao.com/)
 
 
 **📢 访问提醒：**
