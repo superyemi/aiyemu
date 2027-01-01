@@ -50,14 +50,14 @@
 
 这些地址可能随时调整，建议以本仓库最新公布的信息为准。
 
-* [优化线路1](https://9fs6mdj8kr4ve.themeparkfair.com/)
-* [优化线路2](https://fwj83cp5tg76k.themeparkfair.com/)
-* [优化线路3](https://x869crabhswfy.themeparkfair.com/)
-* [优化线路4](https://knw7qhsfmgxcb.themeparkfair.com/)
-* [优化线路5](https://qjwc2ut5gpd3x.chapingwaibao.com/)
-* [优化线路6](https://ns9gf4twxkymh.chapingwaibao.com/)
-* [优化线路7](https://hte527kdrn4fa.chapingwaibao.com/)
-* [优化线路8](https://y789mwtjuefxs.chapingwaibao.com/)
+* [优化线路1](https://ew78yxcgna6d.themeparkfair.com/)
+* [优化线路2](https://68dqjkehvua7.themeparkfair.com/)
+* [优化线路3](https://busay72pgqm8.themeparkfair.com/)
+* [优化线路4](https://89dejqpynczm.themeparkfair.com/)
+* [优化线路5](https://2ndwgabku38v.chapingwaibao.com/)
+* [优化线路6](https://bkzjpmhwys5n.chapingwaibao.com/)
+* [优化线路7](https://kgq4j3u79x8a.chapingwaibao.com/)
+* [优化线路8](https://49pdneb23zsa.chapingwaibao.com/)
 
 
 **📢 访问提醒：**
